@@ -1,0 +1,89 @@
+# Contact Tracing, Visitor Management, Mobile Assets/Employee Attendance App
+
+```diff
+- If you like this project, please consider giving it a star (*) and follow me at GitHub & YouTube.
+```
+[<img src="https://github.com/AmitXShukla/AmitXShukla.github.io/blob/master/assets/icons/youtube.svg" width=40 height=50>](https://youtube.com/AmitShukla_AI)
+[<img src="https://github.com/AmitXShukla/AmitXShukla.github.io/blob/master/assets/icons/github.svg" width=40 height=50>](https://github.com/AmitXShukla)
+[<img src="https://github.com/AmitXShukla/AmitXShukla.github.io/blob/master/assets/icons/medium.svg" width=40 height=50>](https://medium.com/@Amit_Shukla)
+[<img src="https://github.com/AmitXShukla/AmitXShukla.github.io/blob/master/assets/icons/twitter_1.svg" width=40 height=50>](https://twitter.com/ashuklax)
+
+
+## Objective
+An Electronic Visitor register App for storing Host & Guest Records, Picture Attendance with GPS Locations using user's mobile phone
+
+## Privacy is key
+The idea of contact tracing prompts some concerns regarding medical privacy, and public health officials take those concerns seriously.
+They are ethically and, in most states, legally bound to protect the information and use it only for public health purposes.
+
+<h2><a href="https://www.youtube.com/playlist?list=PLp0TENYyY8lHnfxOOzZ_hTnPF8Hh3eKDo">Video Tutorials!</a></h2>
+<h2>This repository is updated to Angular 10</h2>
+<h2>Tools: </h2>
+<b>front-end:</b> Angular 10<br/>
+<b>back-end:</b> Google Firestore / Firebase<br/>
+Pro Version: AI, Machine Learning Algorithm supported Advance features<br/>
+<h3><i>send an email to info@elishconsulting.com for Pro version enquiries.</i></h3>
+<h2>Features</h2>
+<ol>
+<li>Paperless Records for Visitors, Contact Tree and Host</li>
+<li>Save Visits with Pictures and GPS Locations</li>
+<li>Online and/or Offline App</li>
+<li>One App for multiple platforms (iOS, Android, Desktop, Cloud etc.)</li>
+<li>Instant access to ALL guest/host historical records at guest check-in.</li>
+<li>No Thumb expressions or card punching to verify identify.</li>
+<li>Auto Face Recognition (Pro version only).</li>
+<li>Live Contact instant Notifications (Pro version) </li>
+<li>Social Authentication</li>
+<li>Online and/or Offline (delayed capture) App</li>
+<li>One App for multiple platforms (iOS, Android, Desktop, Cloud etc.)</li>
+<li>Store and Access millions of records instantly</li>
+<li>Paperless and Mobile on-premise/private cloud App deployement</li>
+<li>Instant access to millions of current & historical records at anytime</li>
+<li>iOS/Android app (notification enabled) / Advance Custom features (Pro version only)</li>
+<li>Unlimited Storage (only limited to server/database hosting)</li>
+</ol>
+
+<h2>Let's get started :-</h2>
+
+```ts
+
+// Before we start, Please make sure you have latest version of node js installed.
+// head out to https://nodejs.org/en/ and grab latest nodejs.
+// Once you have nodejs installed, open command prompt/terminal window.
+
+$ node -v // make sure, this command comes back with a node version
+$ npm -v // make sure, this command comes back with a npm version
+
+// How to Install NodeJS on Windows, Mac, Linux & ChromeOS
+// First run
+$ sudo apt-get update
+// and then if needed
+$ sudo apt-get install curl gnupg -y
+// for nodejs version 14
+$ curl -sL https://deb.nodesource.com/setup_14.x | sudo -E bash -
+$ sudo apt-get install -y nodejs
+
+// Install Angular CLI
+$ npm install -g @angular/cli
+$ ng -v // make sure, this command comes back with a npm version
+$ mkdir app
+$ cd app
+$ mkdir client
+$ cd client
+$ ng new SMS
+$ cd SMS
+$ ng serve
+
+```
+
+<h2> Setup Google Firestore / Firebase Database & Role / Rules</h2>
+
+```ts
+service cloud.firestore {
+  match /databases/{database}/documents {
+// CTA App Rules START
+  
+  // CTA App Rules END
+}
+}
+```
